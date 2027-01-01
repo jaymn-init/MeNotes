@@ -1,0 +1,17 @@
+@'
+# Node dependencies and generated files
+node_modules/
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Python environments and cache
+backend/.env/
+backend/userNotesApp/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Local settings and database
+backend/userNotesApp/.env
+backend/userNotesApp/db.sqlite3
+'@ | Set-Content -Encoding utf8 .gitignore
